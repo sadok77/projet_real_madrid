@@ -1,0 +1,205 @@
+@import url(https://fonts.googleapis.com/css2?family=Pacifico&display=swap);
+img{
+     width: 100%;}   
+
+nav a, nav li {
+      color: brown;}
+
+h1{
+     font-size: 40px;
+     font-family: "Noto Sans KR" , cursive ;
+     margin: 0 20px 0 20px;
+     text-align: center;
+}
+body{
+     font-family: Arial, Helvetica, sans-serif;
+     margin: 0;
+}
+
+
+ul {
+margin: 0;
+}
+
+ul{
+     margin: 5px 0;
+     display: flex;
+     gap: 20px;
+}
+h2{
+margin: 0.83em 0 0 0;}
+
+section , nav{padding: 10px;}
+section{padding-bottom: 0;}
+
+* {
+     box-sizing:border-box ;
+}
+header{ 
+text-align: center;
+font-size: 40px;
+font-family: "Pacifico", cursive;
+color: white;
+text-shadow: 0 0 11px black;
+padding-top: 120px;
+
+}
+#slogan{
+     display: block;
+     font-size: 30px;
+padding-top: 20px;
+}
+
+footer{
+     /* background-color: #E2E9C0; */
+     background-image: url("https://imgs.search.brave.com/feVuBEzKCUlAOghNKgcD2x4150xdTmupsOhqpd7keFQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/YWJzdHJhY3QtYmFj/a2dyb3VuZC1kZXNp/Z25fMTE2NC01MDIu/anBnP3NlbXQ9YWlz/X2h5YnJpZCZ3PTc0/MA");
+     background-size: 100px;
+     background-repeat: repeat;
+     padding: 15px;
+     font-size: 14px;}
+.mot  {
+    color: chartreuse;
+}
+.italic{
+     font-style:italic}
+
+.underline{
+     text-decoration: underline;
+}  
+.bold{
+     font-weight: bold;
+}   
+.contenu{
+     padding: 10px;
+}
+.conteneur{
+     width: 1300px;
+  margin: 0 auto;
+}
+span{
+     text-align: center;
+}
+#bienvenue{
+     background-image: url("../images/wp11392289.webp");
+     background-repeat: no-repeat;
+     background-size: cover;
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+}
+#top{
+     font-size: 19px;
+     text-align: center;
+     margin-bottom: 30px;
+}
+
+
+.ucl{
+     background-size: cover;
+height: 400px;
+width: 400px;
+border: 3px solid white;
+transition: all 0.2s;
+border-radius: 20px;
+font-size: 40px;
+color: white;
+cursor: pointer;
+text-shadow: 0 0 40px black;
+display: flex;
+justify-content: center;
+align-items:center;
+
+}
+.ucl:hover{
+border: 3px solid #430C05;}
+#ulogo{
+     background-image: url(" https://cdn.worldvectorlogo.com/logos/real-madrid-c-f.svg");
+     
+height: 300px;
+width: 300px;
+margin: 0 auto;
+}
+
+
+#voir{
+     display: inline-flex; align-items: center;color: #ff7373; transition: all 0.4s;gap: 0;
+}
+#voir:hover{gap: 10px;}
+#flexbox-foot{display: flex;
+      align-items: center; 
+      justify-content:left;
+}
+
+#ucl2016 {
+background-image: url("https://imgs.search.brave.com/JMZ7ubSqYHyIvAX72nRj7iX8nNG-xZ_0k_yxE3mYV0s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wNC53/YWxscGFwZXJiZXR0/ZXIuY29tL3dhbGxw/YXBlci83MjgvNjA2/LzQ4MS9yZWFsLW1h/ZHJpZC1jaGFtcGlv/bnMtbGVhZ3VlLXdp/bm5lcnMtMjAxNi13/YWxscGFwZXItcHJl/dmlldy5qcGc");
+
+}
+#ucl2017{
+background-image: url("https://imgs.search.brave.com/s0ltkKP0vhUplC7tUxHJQU4_vRkrecqL0_XaE82JyDI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2NhLzVh/LzhlL2NhNWE4ZWY3/MTU5ZjI3MzUzOWU1/ZWZmNjJiNzc2NzU0/LmpwZw");
+}
+#ucl2018{
+     background-image: url("https://imgs.search.brave.com/iYbVsBpikQ9D1MBljDPfQC1dztPWt3HVCskM-8R8TTM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvOTYy/ODM1NzcwL3Bob3Rv/L3Nlcmdpby1yYW1v/cy1vZi1yZWFsLW1h/ZHJpZC1jZWxlYnJh/dGVzLXdpdGgtdGhl/LXVlZmEtY2hhbXBp/b25zLWxlYWd1ZS10/cm9waHktZm9sbG93/aW5nLWhpcy5qcGc_/cz02MTJ4NjEyJnc9/MCZrPTIwJmM9Rlg1/LTRjZ29vcW45UEY0/OWpxWWVaSENhSS0x/X0V4ZklSZ21tWjlf/MnMwVT0");
+}
+#flexbox-ucl {
+     display: flex;
+     gap: 30px;
+     
+}
+
+  @media all and (max-width: 1100px) {
+     .conteneur{ 
+          width: 800px;
+     }
+     #flexbox-ucl{
+               grid-template-columns:repeat(2, 1fr) ;
+          }
+          #ucl2016{ grid-column:auto ;
+
+     }
+      #ucl2017{ grid-column:auto ;
+          
+              }
+             #ucl2018{
+          grid-column:auto 
+                  }
+     
+     }
+
+@media all and (max-width: 800px) {
+     .conteneur{
+          width: 700px;
+          #flexbox-ucl{
+               grid-template-columns: 1fr;
+          }
+     }
+#ucl2016{ grid-column: auto ;
+
+     }
+      #ucl2017{ grid-column:auto ;
+          
+              }
+             #ucl2018{
+          grid-column:auto 
+                  }
+#flexbox-foot{
+flex-direction: column;
+
+
+}
+                  
+
+
+}
+@media all and (max-width: 570px) {
+     .conteneur{
+
+width: 100%;
+     }
+
+}
+      
+
+
+
+
+
